@@ -1,2 +1,2 @@
-# latin-deprecated-
+# latin-deprecated
 NOT BEING UPDATED ANYMORE
